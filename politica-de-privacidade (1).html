@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidade — Gestão de Tráfego Meta</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #0d0d0d;
+      --surface: #151515;
+      --border: #2a2a2a;
+      --accent: #c8a96e;
+      --accent-soft: rgba(200, 169, 110, 0.1);
+      --text: #e8e4de;
+      --muted: #888;
+      --heading-font: 'Playfair Display', serif;
+      --body-font: 'DM Sans', sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: var(--body-font); font-weight: 300; line-height: 1.8; font-size: 16px; }
+    header { border-bottom: 1px solid var(--border); padding: 48px 0 40px; text-align: center; position: relative; overflow: hidden; }
+    header::before { content: ''; position: absolute; top: -60px; left: 50%; transform: translateX(-50%); width: 400px; height: 400px; background: radial-gradient(circle, rgba(200,169,110,0.08) 0%, transparent 70%); pointer-events: none; }
+    .badge { display: inline-block; font-size: 11px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 4px 14px; border-radius: 2px; margin-bottom: 20px; }
+    header h1 { font-family: var(--heading-font); font-size: clamp(28px, 5vw, 48px); font-weight: 700; color: #fff; margin-bottom: 12px; }
+    header p { color: var(--muted); font-size: 14px; letter-spacing: 0.5px; }
+    .container { max-width: 800px; margin: 0 auto; padding: 0 24px; }
+    main { padding: 64px 0 96px; }
+    .intro { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 24px 28px; border-radius: 0 8px 8px 0; margin-bottom: 56px; font-size: 15px; color: #c8bfb2; }
+    section { margin-bottom: 52px; padding-bottom: 52px; border-bottom: 1px solid var(--border); }
+    section:last-of-type { border-bottom: none; }
+    .section-number { font-size: 11px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; display: block; }
+    section h2 { font-family: var(--heading-font); font-size: 22px; font-weight: 700; color: #fff; margin-bottom: 20px; }
+    section p { color: #b0a99e; margin-bottom: 14px; font-size: 15px; }
+    section p:last-child { margin-bottom: 0; }
+    ul { list-style: none; margin: 16px 0; }
+    ul li { color: #b0a99e; font-size: 15px; padding: 8px 0 8px 20px; position: relative; border-bottom: 1px solid #1e1e1e; }
+    ul li:last-child { border-bottom: none; }
+    ul li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-size: 13px; }
+    .highlight-box { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 20px 24px; margin: 20px 0; }
+    .highlight-box strong { color: var(--accent); font-weight: 500; }
+    .contact-block { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 32px; text-align: center; }
+    .contact-block h3 { font-family: var(--heading-font); font-size: 20px; color: #fff; margin-bottom: 10px; }
+    .contact-block p { color: var(--muted); font-size: 14px; margin-bottom: 6px; }
+    .contact-block a { color: var(--accent); text-decoration: none; }
+    footer { border-top: 1px solid var(--border); padding: 28px 0; text-align: center; }
+    footer p { color: var(--muted); font-size: 13px; }
+    footer span { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="badge">Documento Oficial</div>
+      <h1>Política de Privacidade</h1>
+      <p>Última atualização: Junho de 2026</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <div class="intro">
+        Esta Política de Privacidade descreve como coletamos, utilizamos e protegemos os dados acessados por meio das APIs e plataformas da Meta Platforms, Inc. (Facebook e Instagram), no contexto da prestação de serviços de gestão de tráfego pago e marketing digital. Esta política é exigida pelo Meta for Developers e está em conformidade com a Política de Dados da Meta, a LGPD (Lei nº 13.709/2018) e demais regulamentações aplicáveis.
+      </div>
+
+      <section>
+        <span class="section-number">01</span>
+        <h2>Sobre Esta Aplicação e os Serviços Prestados</h2>
+        <p>Esta aplicação é utilizada por profissionais e agências de gestão de tráfego pago para acessar, via API do Meta, as contas de anúncios, páginas, públicos e métricas dos clientes contratantes, com o objetivo de planejar, criar, gerenciar e otimizar campanhas publicitárias no Facebook e Instagram.</p>
+        <p>O acesso às ferramentas e dados da plataforma Meta é realizado exclusivamente em nome dos clientes contratantes, com autorização prévia concedida pelos mesmos através do Meta Business Manager.</p>
+      </section>
+
+      <section>
+        <span class="section-number">02</span>
+        <h2>Dados Acessados via API do Meta</h2>
+        <p>No exercício dos serviços de gestão de tráfego, esta aplicação pode acessar os seguintes dados por meio da API do Meta:</p>
+        <ul>
+          <li>Dados de contas de anúncios: campanhas, conjuntos de anúncios, criativos, orçamentos e status</li>
+          <li>Métricas e insights de desempenho: alcance, impressões, cliques, conversões, custo por resultado (CPL, CPA, ROAS)</li>
+          <li>Dados de páginas do Facebook e perfis profissionais do Instagram gerenciados pelos clientes</li>
+          <li>Públicos personalizados (Custom Audiences) e públicos semelhantes (Lookalike Audiences)</li>
+          <li>Dados de eventos de conversão rastreados via Pixel do Meta e API de Conversões (Conversions API)</li>
+          <li>Leads capturados por meio de formulários nativos do Facebook (Lead Ads)</li>
+          <li>Informações de catálogos de produtos para campanhas de Dynamic Ads</li>
+          <li>Dados de pixels instalados nos sites e landing pages dos clientes</li>
+          <li>Informações de faturamento e gastos das contas de anúncios</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-number">03</span>
+        <h2>Finalidade do Uso dos Dados do Meta</h2>
+        <p>Os dados acessados via API do Meta são utilizados exclusivamente para as seguintes finalidades:</p>
+        <ul>
+          <li>Criação, publicação e gerenciamento de campanhas de anúncios no Facebook e Instagram</li>
+          <li>Segmentação de audiências e criação de públicos personalizados e semelhantes</li>
+          <li>Otimização de campanhas com base em métricas de desempenho e eventos de conversão</li>
+          <li>Retargeting de usuários que interagiram com anúncios, páginas ou sites dos clientes</li>
+          <li>Testes A/B de criativos, copies e segmentações</li>
+          <li>Rastreamento e mensuração de conversões (compras, cadastros, leads)</li>
+          <li>Geração de relatórios de desempenho para os clientes contratantes</li>
+          <li>Gestão de orçamentos e lances das campanhas</li>
+          <li>Publicação de conteúdo orgânico e impulsionamento de publicações nas páginas dos clientes</li>
+        </ul>
+        <div class="highlight-box">
+          <strong>Importante:</strong> Os dados acessados não são utilizados para fins próprios desta aplicação, não são vendidos a terceiros e não são usados para segmentação de anúncios fora do escopo do serviço prestado ao cliente contratante.
+        </div>
+      </section>
+
+      <section>
+        <span class="section-number">04</span>
+        <h2>Permissões Utilizadas da API do Meta</h2>
+        <p>Para a execução dos serviços de gestão de tráfego, esta aplicação solicita as seguintes permissões da API do Meta:</p>
+        <ul>
+          <li><strong style="color:#c8a96e">ads_management</strong> — Criar, editar e gerenciar campanhas de anúncios</li>
+          <li><strong style="color:#c8a96e">ads_read</strong> — Ler métricas e dados de desempenho das campanhas</li>
+          <li><strong style="color:#c8a96e">business_management</strong> — Acessar e gerenciar ativos do Business Manager do cliente</li>
+          <li><strong style="color:#c8a96e">pages_manage_ads</strong> — Gerenciar anúncios vinculados às páginas do Facebook</li>
+          <li><strong style="color:#c8a96e">pages_read_engagement</strong> — Ler dados de engajamento das páginas</li>
+          <li><strong style="color:#c8a96e">pages_manage_posts</strong> — Publicar e gerenciar posts nas páginas dos clientes</li>
+          <li><strong style="color:#c8a96e">instagram_basic</strong> — Acessar informações básicas do perfil profissional do Instagram</li>
+          <li><strong style="color:#c8a96e">instagram_manage_insights</strong> — Ler métricas e insights do Instagram</li>
+          <li><strong style="color:#c8a96e">leads_retrieval</strong> — Acessar leads capturados via formulários de Lead Ads</li>
+          <li><strong style="color:#c8a96e">read_insights</strong> — Acessar dados de insights e analytics das páginas e campanhas</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-number">05</span>
+        <h2>Pixel do Meta e API de Conversões</h2>
+        <p>As campanhas gerenciadas utilizam o Pixel do Meta e/ou a API de Conversões (Conversions API) instalados nos sites e landing pages dos clientes. Esses recursos coletam eventos de comportamento dos visitantes — como visualizações de página, adições ao carrinho, cadastros e compras — para fins de otimização e mensuração das campanhas.</p>
+        <p>Os dados coletados pelo Pixel e pela API de Conversões são transmitidos diretamente à plataforma Meta e utilizados conforme a Política de Dados da Meta. Os usuários podem gerenciar suas preferências de rastreamento nas configurações de privacidade do Facebook ou através das opções de cookies dos sites visitados.</p>
+      </section>
+
+      <section>
+        <span class="section-number">06</span>
+        <h2>Compartilhamento de Dados</h2>
+        <p>Os dados acessados via Meta não são compartilhados com terceiros, exceto nas seguintes situações:</p>
+        <ul>
+          <li>Com a própria plataforma Meta, para fins de veiculação e otimização das campanhas</li>
+          <li>Com o cliente contratante, titular das contas e dos dados</li>
+          <li>Com parceiros técnicos diretamente envolvidos na execução dos serviços, sob obrigação de confidencialidade</li>
+          <li>Por exigência legal ou regulatória de autoridade competente</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-number">07</span>
+        <h2>Armazenamento e Segurança dos Dados</h2>
+        <p>Os dados acessados via API do Meta são armazenados apenas pelo tempo necessário para a prestação dos serviços contratados. Adotamos as seguintes medidas de segurança:</p>
+        <ul>
+          <li>Autenticação em dois fatores (2FA) em todas as contas da plataforma Meta</li>
+          <li>Acesso restrito às contas apenas por profissionais autorizados pelo cliente via Business Manager</li>
+          <li>Não armazenamento de tokens de acesso da API em ambientes inseguros</li>
+          <li>Revogação de acessos ao encerramento do contrato de prestação de serviços</li>
+          <li>Sigilo profissional sobre dados, estratégias e informações confidenciais dos clientes</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-number">08</span>
+        <h2>Direitos dos Usuários (LGPD)</h2>
+        <p>Em conformidade com a LGPD (Lei nº 13.709/2018), os titulares de dados pessoais têm os seguintes direitos:</p>
+        <ul>
+          <li>Confirmação da existência de tratamento de seus dados pessoais</li>
+          <li>Acesso, correção ou atualização dos dados coletados</li>
+          <li>Eliminação dos dados pessoais tratados com base no consentimento</li>
+          <li>Oposição ao tratamento de dados em desconformidade com a lei</li>
+          <li>Revogação do consentimento a qualquer momento</li>
+          <li>Portabilidade dos dados a outro fornecedor</li>
+        </ul>
+        <p>Para exercer qualquer um desses direitos ou para solicitar a exclusão de seus dados, entre em contato pelos canais indicados abaixo.</p>
+      </section>
+
+      <section>
+        <span class="section-number">09</span>
+        <h2>Conformidade com as Políticas da Meta</h2>
+        <p>Esta aplicação e os serviços prestados estão em conformidade com:</p>
+        <ul>
+          <li>Política de Dados da Meta (Meta Data Policy)</li>
+          <li>Termos de Serviço da Plataforma Meta (Meta Platform Terms)</li>
+          <li>Políticas de Publicidade do Meta (Meta Advertising Policies)</li>
+          <li>Termos da API de Marketing do Meta (Meta Marketing API Terms)</li>
+          <li>LGPD — Lei Geral de Proteção de Dados (Lei nº 13.709/2018)</li>
+        </ul>
+      </section>
+
+      <section>
+        <span class="section-number">10</span>
+        <h2>Alterações nesta Política</h2>
+        <p>Esta Política de Privacidade pode ser atualizada periodicamente para refletir mudanças nas práticas de dados, nas APIs da Meta ou na legislação aplicável. A data de última atualização sempre será indicada no topo deste documento.</p>
+      </section>
+
+      <div class="contact-block">
+        <h3>Entre em Contato</h3>
+        <p>Para dúvidas, solicitações ou exercício dos seus direitos relacionados à privacidade:</p>
+        <p><a href="mailto:eatshop48@gmail.com">eatshop48@gmail.com</a></p>
+        <p style="margin-top: 16px; font-size: 13px; color: #666;">Responderemos em até 15 dias úteis, conforme previsto na LGPD.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 — Em conformidade com a <span>LGPD (Lei nº 13.709/2018)</span>, as <span>Políticas da Plataforma Meta</span> e os <span>Termos da API de Marketing do Meta</span>.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
